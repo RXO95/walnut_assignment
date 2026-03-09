@@ -1,0 +1,124 @@
+{
+  "brand_1_zomato": {
+    "input": {
+      "brand_name": "Zomato",
+      "industry": "Food Delivery & Restaurant Discovery",
+      "campaign_objective": "engagement",
+      "about_products": "Zomato is India's leading food delivery platform. It connects users with restaurants for delivery and dining out. Known for its witty social media presence, meme culture, and relatable food content. Also offers Zomato Gold membership for dining discounts."
+    },
+    "brand_voice": {
+      "brand_voice_summary": [
+        "Tone is witty, humorous, and hyper-relatable — speaks like a food-obsessed best friend who lives on Twitter",
+        "Target audience is urban millennials and Gen-Z (18-35) in India who order food online frequently",
+        "Content themes revolve around food cravings, relatable daily moments, trending memes, and subtle product promotion",
+        "Communication style uses short punchy lines, pop culture references, minimal hashtags, and lots of emoji"
+      ],
+      "tone": "Witty & Relatable",
+      "target_audience": "Urban Indian millennials and Gen-Z, frequent food orderers, meme-savvy internet users",
+      "content_themes": ["food cravings", "relatable humour", "trending memes", "subtle promotions"]
+    },
+    "tweets": [
+      {
+        "text": "you: I'll cook today\nalso you 30 mins later: *opens Zomato*\n\nwe know you too well 😌🍕",
+        "style": "witty"
+      },
+      {
+        "text": "that 'what should I eat' stare at the ceiling hits different at 2 AM. good thing we're still delivering 🌙",
+        "style": "engaging"
+      },
+      {
+        "text": "biryani is not a food. it's a love language. 💛\n\norder yours now on Zomato.",
+        "style": "promotional"
+      },
+      {
+        "text": "unpopular opinion: the person who picks the restaurant for the group deserves a Nobel Peace Prize 🏆",
+        "style": "witty"
+      },
+      {
+        "text": "fun fact: Indians order more biryani on rainy days than any other dish. science hasn't explained this yet, but we respect it 🌧️🍗",
+        "style": "informative"
+      },
+      {
+        "text": "POV: you said 'let's eat healthy this week' and it's Monday night and you're adding extra cheese to your pizza 🧀\n\nno judgement. we deliver that too.",
+        "style": "engaging"
+      },
+      {
+        "text": "Zomato Gold members saved an average of ₹4,200 last month on dining out. just saying 👀✨\n\nget Gold → link in bio",
+        "style": "promotional"
+      },
+      {
+        "text": "the delivery partner is 2 mins away.\n\nyou: *stands at the door like a golden retriever waiting for its human*\n\nwe get it 🐕",
+        "style": "witty"
+      },
+      {
+        "text": "did you know? your Zomato app remembers your past orders so you can reorder your comfort food in 2 taps. we call that emotional support tech 🫶",
+        "style": "informative"
+      },
+      {
+        "text": "weekend plan:\n☐ gym\n☐ laundry\n☑️ order from 3 different restaurants\n\nZomato understands priorities. 🫡",
+        "style": "engaging"
+      }
+    ]
+  },
+  "brand_2_apple": {
+    "input": {
+      "brand_name": "Apple",
+      "industry": "Consumer Technology",
+      "campaign_objective": "product launch",
+      "about_products": "Apple designs premium consumer electronics including iPhone, Mac, iPad, Apple Watch, and AirPods. Known for sleek design, seamless ecosystem integration, privacy-first approach, and innovation. Just launched the latest iPhone with advanced AI features."
+    },
+    "brand_voice": {
+      "brand_voice_summary": [
+        "Tone is premium, minimal, and confident — every word is intentional and carefully chosen",
+        "Target audience is tech-forward professionals, creatives, and premium consumers globally aged 22-55",
+        "Content themes focus on product innovation, design craftsmanship, real-world use cases, and aspirational lifestyle",
+        "Communication style is clean and understated — short declarative sentences, no slang, strategic use of periods for emphasis"
+      ],
+      "tone": "Premium & Minimal",
+      "target_audience": "Tech-forward professionals, creatives, and premium consumers globally",
+      "content_themes": ["product innovation", "design craftsmanship", "privacy", "ecosystem integration"]
+    },
+    "tweets": [
+      {
+        "text": "The smartest iPhone ever. Now with Apple Intelligence built in.\n\nDesigned to understand you. Built to protect you.",
+        "style": "promotional"
+      },
+      {
+        "text": "Shot on iPhone. No filter. No edits.\n\nJust the world as it is. 📸",
+        "style": "engaging"
+      },
+      {
+        "text": "Your data is yours. Period.\n\nPrivacy isn't a feature. It's a right.",
+        "style": "informative"
+      },
+      {
+        "text": "When your Mac talks to your iPhone talks to your iPad talks to your Watch.\n\nThat's not magic. That's ecosystem.",
+        "style": "informative"
+      },
+      {
+        "text": "What if your phone could summarise your emails, rewrite your notes, and still fit in your pocket?\n\nNow it can.",
+        "style": "promotional"
+      },
+      {
+        "text": "Some phones follow trends.\niPhone sets them.\n\n15 years and counting.",
+        "style": "witty"
+      },
+      {
+        "text": "The best camera is the one you always have with you.\n\nWhat did you capture today?",
+        "style": "engaging"
+      },
+      {
+        "text": "Designed in California. Loved everywhere.\n\nExperience the new iPhone at an Apple Store near you.",
+        "style": "promotional"
+      },
+      {
+        "text": "48MP Main Camera. 5x Optical Zoom. A18 Pro chip.\n\nThe specs speak. The photos sing.",
+        "style": "informative"
+      },
+      {
+        "text": "Other brands: here's 47 features you'll never use.\nApple: here's 5 that will change how you work.\n\nSimplicity wins.",
+        "style": "witty"
+      }
+    ]
+  }
+}
